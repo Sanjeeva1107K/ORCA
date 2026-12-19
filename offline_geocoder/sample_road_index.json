@@ -1,0 +1,37 @@
+{
+  "region": "Rural Corridor Demo Sector",
+  "segments": [
+    {
+      "road_name": "State Highway 24",
+      "landmark": "Sector-4 Rural Bus Stop",
+      "district": "District Sector B",
+      "pin": "600001",
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    {
+      "road_name": "State Highway 24",
+      "landmark": "Canal Bridge Checkpost North",
+      "district": "District Sector B",
+      "pin": "600001",
+      "lat": 11.1325,
+      "lon": 78.6612
+    },
+    {
+      "road_name": "East Valley Connector Road",
+      "landmark": "Primary Health Sub-Center Junction",
+      "district": "District Sector B",
+      "pin": "600002",
+      "lat": 11.1190,
+      "lon": 78.6495
+    },
+    {
+      "road_name": "Forest Perimeter Road",
+      "landmark": "Milepost 14 Watchtower",
+      "district": "District Sector C",
+      "pin": "600003",
+      "lat": 11.1410,
+      "lon": 78.6720
+    }
+  ]
+}
